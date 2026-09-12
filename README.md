@@ -2,8 +2,8 @@
 
 <div align="center">
 
-<a href="https://arxiv.org/pdf/2607.00850">
-  <img src="https://img.shields.io/badge/Paper-PDF-brightgreen.svg" alt="Paper">
+<a href="https://link.springer.com/chapter/10.1007/978-3-032-37670-1_36">
+  <img src="https://img.shields.io/badge/Paper-Springer-brightgreen.svg" alt="Paper">
 </a>
 
 <a href="https://arxiv.org/abs/2607.00850">
@@ -13,14 +13,17 @@
 </div>
 
 ```bibtex
-@misc{li2026mirrorfusion,
-      title={Mirror-Fusion Attention for Reflection-Aware Self-Supervised Representation Learning}, 
-      author={Ruixin Li and Jin Liu and Yuling Shi and Stefano Lodi},
-      year={2026},
-      eprint={2607.00850},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2607.00850}, 
+@inproceedings{li2027mirrorfusion,
+  title     = {Mirror-Fusion Attention for Reflection-Aware Self-Supervised Representation Learning},
+  author    = {Li, Ruixin and Liu, Jin and Shi, Yuling and Lodi, Stefano},
+  booktitle = {Machine Learning and Knowledge Discovery in Databases. Research Track},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16945},
+  pages     = {629--647},
+  year      = {2027},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-032-37670-1_36},
+  url       = {https://doi.org/10.1007/978-3-032-37670-1_36}
 }
 ```
 
